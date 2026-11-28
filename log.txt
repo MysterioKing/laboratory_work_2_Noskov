@@ -1,34 +1,31 @@
-2026-10-19 13:13:49 | Program started
-2026-10-19 13:13:52 | Selected menu item 1
-2026-10-19 13:14:34 | Added pipe ID 1
-2026-10-24 18:0:10 | Program started
-2026-10-24 18:0:15 | Selected menu item 11
-2026-10-24 18:0:24 | Failed to load data from 1
-2026-10-24 18:0:27 | Selected menu item 1
-2026-10-24 18:0:41 | Added pipe ID 1
-2026-10-24 18:0:43 | Selected menu item 1
-2026-10-24 18:0:57 | Added pipe ID 2
-2026-10-24 18:0:59 | Selected menu item 3
-2026-10-24 18:0:59 | Viewed all objects
-2026-10-24 18:1:6 | Selected menu item 8
-2026-10-24 18:1:11 | Searched pipes by name: e
-2026-10-24 18:1:33 | Selected menu item 8
-2026-10-24 18:1:35 | Searched pipes by name: t
-2026-10-24 18:1:46 | Batch deleted 1 pipes
-2026-10-24 18:1:48 | Selected menu item 3
-2026-10-24 18:1:48 | Viewed all objects
-2026-10-24 18:1:53 | Selected menu item 10
-2026-10-24 18:1:58 | Saved data to file.txt
-2026-10-24 18:2:4 | Selected menu item 0
-2026-10-24 18:2:4 | Program finished
-2026-10-24 18:2:6 | Program started
-2026-10-24 18:2:10 | Selected menu item 3
-2026-10-24 18:2:10 | Viewed all objects
-2026-10-24 18:2:11 | Selected menu item 11
-2026-10-24 18:2:16 | Loaded data from file.txt
-2026-10-24 18:2:19 | Selected menu item 3
-2026-10-24 18:2:19 | Viewed all objects
-2026-10-24 18:06:51 | Program started
-2026-10-24 18:06:57 | Selected menu item 9
-2026-10-24 18:06:59 | Selected menu item 0
-2026-10-24 18:06:59 | Program finished
+2026-11-02 16:28:49 | Program started
+2026-11-02 16:31:39 | Selected menu item 1
+2026-11-02 16:31:43 | Added pipe ID 1
+2026-11-02 16:31:45 | Selected menu item 1
+2026-11-02 16:31:50 | Added pipe ID 2
+2026-11-02 16:31:51 | Selected menu item 1
+2026-11-02 16:31:57 | Added pipe ID 3
+2026-11-02 16:31:58 | Selected menu item 3
+2026-11-02 16:31:58 | Viewed all objects
+2026-11-02 16:32:04 | Selected menu item 4
+2026-11-02 16:32:08 | Searched pipes by name: tr
+2026-11-02 16:32:15 | Batch deleted 3 pipes
+2026-11-02 16:32:17 | Selected menu item 3
+2026-11-02 16:32:17 | Viewed all objects
+2026-11-02 16:32:30 | Selected menu item 1
+2026-11-02 16:32:36 | Added pipe ID 4
+2026-11-02 16:32:37 | Selected menu item 3
+2026-11-02 16:32:37 | Viewed all objects
+2026-11-02 16:32:50 | Selected menu item 6
+2026-11-02 16:32:53 | Saved data to data
+2026-11-02 16:32:56 | Selected menu item 0
+2026-11-02 16:32:56 | Program finished
+2026-11-02 16:33:01 | Program started
+2026-11-02 16:33:04 | Selected menu item 7
+2026-11-02 16:33:05 | Loaded data from data
+2026-11-02 16:33:07 | Selected menu item 3
+2026-11-02 16:33:07 | Viewed all objects
+2026-11-02 16:33:19 | Selected menu item 1
+2026-11-02 16:33:25 | Added pipe ID 5
+2026-11-02 16:33:26 | Selected menu item 3
+2026-11-02 16:33:26 | Viewed all objects
